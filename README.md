@@ -25,7 +25,7 @@ Aqui estão algumas das tecnologias com as quais já tive contato e utilizo em m
 
 ### 📫 Como me encontrar
 
-* 💼 **LinkedIn:** Bruno Toledo Bispo (www.linkedin.com/in/bruno-toledo-bispo-7676213a1)
+* 💼 **LinkedIn:** Bruno Toledo Bispo (www.linkedin.com/in/bruno-toledo-bispo)
 * 📧 **E-mail:** bruno.t@aluno.ufabc.edu.br (institucional) e brutoledobispo@gmail.com (pessoal)
 
 ---
